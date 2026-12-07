@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>每日词汇练习 老师版 2026-12-08</title>
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #52606d;
+      --line: #d9e2ec;
+      --soft: #f7f9fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "PingFang SC", "Microsoft YaHei", "Heiti SC", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      background: #eef2f6;
+    }
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 12px auto;
+      padding: 10mm 9mm;
+      background: white;
+      page-break-after: always;
+    }
+    .head {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3px;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 7px;
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0; font-size: 27px; line-height: 1.15; letter-spacing: 0; white-space: nowrap; }
+    .meta { color: var(--muted); font-size: 13px; line-height: 1.35; text-align: right; }
+    .checkline {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      margin: 7px 0 9px;
+      color: var(--muted);
+    }
+    .checkline span { border-bottom: 1px solid var(--line); min-height: 16px; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    th, td { border: 1px solid var(--line); padding: 8px 7px; vertical-align: top; }
+    th { background: var(--soft); font-weight: 700; text-align: left; }
+    .category-row td {
+      padding: 4px 7px;
+      background: #eef2f6;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+    }
+    .category-row { break-after: avoid; page-break-after: avoid; }
+    .n { width: 7mm; text-align: center; color: var(--muted); }
+    .word { width: 38mm; font-family: Arial, Helvetica, "PingFang SC", sans-serif; font-weight: 700; font-size: 18px; overflow-wrap: anywhere; }
+    .cn { width: 32mm; font-weight: 700; }
+    .example { width: auto; font-family: Arial, Helvetica, "PingFang SC", sans-serif; }
+    .write-space { width: 46mm; min-height: 22px; }
+    .check-col { width: 17mm; text-align: center; }
+    .box {
+      display: inline-block;
+      width: 15px;
+      height: 15px;
+      border: 1.4px solid var(--ink);
+      vertical-align: middle;
+    }
+    strong { font-weight: 800; text-decoration: underline; text-underline-offset: 2px; }
+    .blank {
+      display: inline-block;
+      width: 24mm;
+      border-bottom: 1.6px solid var(--ink);
+      height: 1em;
+      vertical-align: -1px;
+    }
+    .answer-line {
+      display: block;
+      width: 100%;
+      min-height: 1.25em;
+      border-bottom: 1.4px solid var(--line);
+    }
+    .empty {
+      padding: 18px;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      background: var(--soft);
+    }
+    .question-list {
+      display: block;
+    }
+    .question-card + .question-card { margin-top: 10px; }
+    .question-card {
+      border: 1px solid var(--line);
+      padding: 8px;
+      page-break-inside: avoid;
+    }
+    .question-meta {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .question-instruction {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .question-prompt {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 7px;
+    }
+    .question-image {
+      display: block;
+      max-width: 100%;
+      max-height: 118mm;
+      object-fit: contain;
+      margin: 4px auto 8px;
+      border: 1px solid var(--line);
+    }
+    .math-question .question-image {
+      width: 100%;
+      max-height: 150mm;
+    }
+    .english-screenshot .question-image {
+      width: 100%;
+      max-height: 180mm;
+    }
+    .scan-page h1 { font-size: 18px; }
+    .scan-page .scan-meta { font-size: 11px; color: var(--muted); }
+    .scan-page .scan-image { display: block; width: 100%; height: 246mm; object-fit: contain; margin: 3mm auto 0; }
+    .scan-page .question-check { font-size: 12px; }
+    
+  .teacher-scan-layout { --answer-width:48mm; --answer-gap:4mm; display:grid; grid-template-columns:minmax(0,1fr) var(--answer-width); gap:var(--answer-gap); align-items:stretch; margin-top:3mm; }
+  .teacher-image-frame { min-width:0; }
+  .teacher-scan-layout .scan-image,.teacher-scan-layout .original-image { display:block; width:100%; height:auto; max-height:246mm; object-fit:contain; object-position:top center; margin:0; }
+  .teacher-answer-margin { position:relative; min-width:0; padding:0; margin:0; font-family:Arial,"PingFang SC",sans-serif; font-size:13px; }
+  .aligned-answer { position:absolute; top:calc(var(--answer-y) * 100%); left:0; width:100%; transform:translateY(-50%); }
+  .aligned-answer p { color:#c00000; font-size:inherit; font-weight:600; line-height:1.3; margin:0; overflow-wrap:anywhere; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .aligned-answer p+p { margin-top:2px; }
+  .teacher-answer-guides { position:absolute; top:0; left:calc(-1 * var(--answer-gap)); width:var(--answer-gap); height:100%; overflow:visible; pointer-events:none; }
+  .teacher-answer-guides path { fill:none; stroke:#c00000; stroke-width:.7; opacity:.4; vector-effect:non-scaling-stroke; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  @media screen and (max-width:720px) {
+    .scan-page .teacher-scan-layout { min-width:726px; }
+  }
+
+    .question-answer {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+    .question-answer {
+      color: #c00000;
+      font-family: Arial, "PingFang SC", sans-serif;
+      font-weight: 600;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .question-workspace {
+      min-height: 44mm;
+      border-bottom: 1.4px solid var(--line);
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .math-question .question-workspace {
+      min-height: 84mm;
+    }
+    .question-check {
+      margin-top: 6px;
+      color: var(--muted);
+      text-align: right;
+    }
+    @media screen and (max-width: 720px) {
+      body { font-size: 13px; background: white; }
+      .page {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 12px;
+        overflow-x: auto;
+      }
+      h1 { font-size: 21px; white-space: normal; }
+      .meta { text-align: left; }
+      .checkline { grid-template-columns: 1fr; gap: 5px; }
+      th, td { padding: 5px 4px; }
+      .n { width: 28px; }
+      .word { width: 88px; font-size: 14px; overflow-wrap: anywhere; }
+      .cn { width: 76px; overflow-wrap: anywhere; }
+      .example { overflow-wrap: anywhere; }
+      .write-space { width: 92px; }
+      .check-col { width: 48px; }
+      .blank { width: 52px; }
+      .question-prompt { font-size: 15px; }
+      .question-image { max-height: none; }
+    }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: white; }
+      .page { margin: 0; box-shadow: none; }
+      .page:last-of-type { padding-bottom: 5mm; page-break-after: auto; break-after: auto; }
+      .page:has(.compact-vocabulary) { padding-bottom: 5mm; }
+      table tr { break-inside: avoid; page-break-inside: avoid; }
+      .compact-vocabulary tbody tr:not(.category-row) td { padding-top: 5px; padding-bottom: 5px; }
+      .english-spelling-student .compact-vocabulary tbody tr:not(.category-row) td { padding-block: 3px; }
+      .english-spelling-teacher .compact-vocabulary tbody tr:not(.category-row) td { padding-block: 2px; }
+      .english-spelling-teacher .compact-vocabulary .category-row td, .english-spelling-student .compact-vocabulary .category-row td { padding-block: 1px; }
+      .english-spelling-teacher .word { font-size: 17px; }
+    }
+  
+    /* daily-practice-timing */
+    .practice-timing-meta { display:flex; justify-content:space-between; align-items:baseline; gap:12px; text-align:left; }
+    .practice-timing { color:var(--ink); font-weight:600; white-space:nowrap; }
+    @media screen and (max-width:720px) {
+      .practice-timing-meta { flex-wrap:wrap; gap:2px 12px; }
+      .practice-timing { white-space:normal; }
+    }
+  </style>
+</head>
+<body>
+<section class="page english-spelling-teacher">
+  <div class="head">
+    <h1>英语默写 老师版</h1>
+    <div class="meta practice-timing-meta" data-practice-timing="true"><span class="practice-timing">整套预习10分钟 · 单词四项合计20分钟</span><span>2026-12-08</span></div>
+  </div>
+  <div class="checkline">
+    <span>姓名：</span>
+    <span>日期：</span>
+    <span>用时：</span>
+  </div>
+  <table class="compact-vocabulary">
+    <thead>
+      <tr>
+        <th class="n">#</th>
+        <th class="word">单词/词组</th>
+        <th class="cn">中文意思</th>
+        <th class="example">例句/说明</th>
+        <th class="check-col">已掌握</th>
+      </tr>
+    </thead>
+    <tbody>
+<tr class="category-row"><td colspan="5">noun 名词</td></tr>
+<tr>
+        <td class="n">1</td>
+        <td class="word">tail</td>
+        <td class="cn">尾巴</td>
+        <td class="example">The dog wags its <strong>tail</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">2</td>
+        <td class="word">group</td>
+        <td class="cn">小组</td>
+        <td class="example">We work in a <strong>group</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">3</td>
+        <td class="word">writer</td>
+        <td class="cn">作家</td>
+        <td class="example">The <strong>writer</strong> writes stories.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">4</td>
+        <td class="word">supermarket</td>
+        <td class="cn">超市</td>
+        <td class="example">We buy food at the <strong>supermarket</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">5</td>
+        <td class="word">diary</td>
+        <td class="cn">日记</td>
+        <td class="example">I write in my <strong>diary</strong> every evening.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">verb 动词</td></tr>
+<tr>
+        <td class="n">6</td>
+        <td class="word">invite</td>
+        <td class="cn">邀请</td>
+        <td class="example">I <strong>invite</strong> my friend to my home.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">7</td>
+        <td class="word">move</td>
+        <td class="cn">移动</td>
+        <td class="example">Please <strong>move</strong> to the left.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">phrase 短语</td></tr>
+<tr>
+        <td class="n">8</td>
+        <td class="word">turn right</td>
+        <td class="cn">右转</td>
+        <td class="example"><strong>Turn right</strong> after the shop.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">9</td>
+        <td class="word">stay at home</td>
+        <td class="cn">留在家里</td>
+        <td class="example">We <strong>stay at home</strong> on rainy days.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">10</td>
+        <td class="word">look after</td>
+        <td class="cn">照顾</td>
+        <td class="example">I <strong>look after</strong> my little sister.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">11</td>
+        <td class="word">Christmas Eve</td>
+        <td class="cn">平安夜</td>
+        <td class="example">We decorate the tree on <strong>Christmas Eve</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">noun phrase 名词短语</td></tr>
+<tr>
+        <td class="n">12</td>
+        <td class="word">basketball court</td>
+        <td class="cn">篮球场</td>
+        <td class="example">We play on the <strong>basketball court</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">adjective 形容词</td></tr>
+<tr>
+        <td class="n">13</td>
+        <td class="word">famous</td>
+        <td class="cn">著名的</td>
+        <td class="example">This is a <strong>famous</strong> place.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">14</td>
+        <td class="word">impolite</td>
+        <td class="cn">不礼貌的</td>
+        <td class="example">It is <strong>impolite</strong> to shout.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">15</td>
+        <td class="word">helpful</td>
+        <td class="cn">有帮助的</td>
+        <td class="example">This map is <strong>helpful</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">16</td>
+        <td class="word">popular</td>
+        <td class="cn">流行的</td>
+        <td class="example">This song is <strong>popular</strong> with children.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">17</td>
+        <td class="word">wet</td>
+        <td class="cn">湿润的；湿的</td>
+        <td class="example">My shoes are <strong>wet</strong> from the rain.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">modal verb 情态动词</td></tr>
+<tr>
+        <td class="n">18</td>
+        <td class="word">mustn't</td>
+        <td class="cn">禁止；不准</td>
+        <td class="example">You <strong>mustn't</strong> run in the classroom.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">adverb 副词</td></tr>
+<tr>
+        <td class="n">19</td>
+        <td class="word">usually</td>
+        <td class="cn">通常</td>
+        <td class="example">I <strong>usually</strong> have breakfast at seven.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">20</td>
+        <td class="word">always</td>
+        <td class="cn">总是</td>
+        <td class="example">I <strong>always</strong> wash my hands before eating.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<section class="page">
+  <div class="head">
+    <h1>英语认读 老师版</h1>
+    <div class="meta practice-timing-meta" data-practice-timing="true"><span class="practice-timing">整套预习10分钟 · 单词四项合计20分钟</span><span>2026-12-08</span></div>
+  </div>
+  <div class="checkline">
+    <span>姓名：</span>
+    <span>日期：</span>
+    <span>用时：</span>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th class="n">#</th>
+        <th class="word">单词/词组</th>
+        <th class="cn">中文意思</th>
+        <th class="example">例句/说明</th>
+        <th class="check-col">已掌握</th>
+      </tr>
+    </thead>
+    <tbody>
+<tr class="category-row"><td colspan="5">adjective 形容词</td></tr>
+<tr>
+        <td class="n">1</td>
+        <td class="word">newborn</td>
+        <td class="cn">新生的</td>
+        <td class="example">The <strong>newborn</strong> baby is small.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">2</td>
+        <td class="word">organic</td>
+        <td class="cn">有机的</td>
+        <td class="example">My uncle grows <strong>organic</strong> vegetables.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">3</td>
+        <td class="word">long</td>
+        <td class="cn">长的</td>
+        <td class="example">There is a <strong>long</strong> soft sofa.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">noun 名词</td></tr>
+<tr>
+        <td class="n">4</td>
+        <td class="word">invitation</td>
+        <td class="cn">邀请</td>
+        <td class="example">I got an <strong>invitation</strong> to a party.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">5</td>
+        <td class="word">parrot</td>
+        <td class="cn">鹦鹉</td>
+        <td class="example">The <strong>parrot</strong> can talk.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">6</td>
+        <td class="word">schedule</td>
+        <td class="cn">日程表</td>
+        <td class="example">Our <strong>schedule</strong> shows the time of each lesson.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">7</td>
+        <td class="word">picnic</td>
+        <td class="cn">野餐</td>
+        <td class="example">We have a <strong>picnic</strong> in the park.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">8</td>
+        <td class="word">thief</td>
+        <td class="cn">小偷</td>
+        <td class="example">The <strong>thief</strong> stole a bike.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">9</td>
+        <td class="word">menu</td>
+        <td class="cn">菜单</td>
+        <td class="example">Look at the <strong>menu</strong>. It is teatime.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">10</td>
+        <td class="word">biscuit</td>
+        <td class="cn">饼干</td>
+        <td class="example">Would you like a <strong>biscuit</strong> with your milk?</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">11</td>
+        <td class="word">clearing</td>
+        <td class="cn">林间空地</td>
+        <td class="example">We had a picnic in a small <strong>clearing</strong> in the forest.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">noun phrase 名词短语</td></tr>
+<tr>
+        <td class="n">12</td>
+        <td class="word">cup of hot chocolate</td>
+        <td class="cn">一杯热巧克力</td>
+        <td class="example">I would like a <strong>cup of hot chocolate</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">verb 动词</td></tr>
+<tr>
+        <td class="n">13</td>
+        <td class="word">pack</td>
+        <td class="cn">打包</td>
+        <td class="example">Eric <strong>packs</strong> the basket but there is a hole in the bottom!</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">14</td>
+        <td class="word">reply</td>
+        <td class="cn">回复</td>
+        <td class="example">Please <strong>reply</strong> to my email.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">15</td>
+        <td class="word">save</td>
+        <td class="cn">拯救；节省</td>
+        <td class="example">We can <strong>save</strong> the bird. Turning off the lights can <strong>save</strong> energy.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">16</td>
+        <td class="word">leave</td>
+        <td class="cn">离开</td>
+        <td class="example">We always turn off the lights when we <strong>leave</strong> a room.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">17</td>
+        <td class="word">splash</td>
+        <td class="cn">泼洒；溅</td>
+        <td class="example">They <strong>splash</strong> water onto one another.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">18</td>
+        <td class="word">admire</td>
+        <td class="cn">欣赏；观赏</td>
+        <td class="example">We can <strong>admire</strong> the berries from a safe distance.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">preposition 介词</td></tr>
+<tr>
+        <td class="n">19</td>
+        <td class="word">behind</td>
+        <td class="cn">在后面</td>
+        <td class="example">The cat is <strong>behind</strong> the box.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">verb phrase 动词短语</td></tr>
+<tr>
+        <td class="n">20</td>
+        <td class="word">look at shells</td>
+        <td class="cn">看贝壳</td>
+        <td class="example">We <strong>look at shells</strong> on the beach.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">21</td>
+        <td class="word">have afternoon tea</td>
+        <td class="cn">喝下午茶</td>
+        <td class="example">We <strong>have afternoon tea</strong> together.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">22</td>
+        <td class="word">take a nap</td>
+        <td class="cn">小睡；打盹</td>
+        <td class="example">I <strong>take a nap</strong> after lunch.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">23</td>
+        <td class="word">watch fireworks</td>
+        <td class="cn">看烟花</td>
+        <td class="example">We <strong>watch fireworks</strong> in Tsim Sha Tsui.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">24</td>
+        <td class="word">be afraid of</td>
+        <td class="cn">害怕……</td>
+        <td class="example">You do not need to <strong>be afraid of</strong> this small dog.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">25</td>
+        <td class="word">clean oneself</td>
+        <td class="cn">自我清洁</td>
+        <td class="example">Cats clean themselves, so they do not need frequent baths.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">adverb 副词</td></tr>
+<tr>
+        <td class="n">26</td>
+        <td class="word">off</td>
+        <td class="cn">减价；离开</td>
+        <td class="example">This shirt is 40% <strong>off</strong>. The bird flew <strong>off</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">adjective/noun 形容词/名词</td></tr>
+<tr>
+        <td class="n">27</td>
+        <td class="word">mid-year</td>
+        <td class="cn">年中（的）；学年中期（的）</td>
+        <td class="example">Our <strong>mid-year</strong> test is in January.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">interrogative adverb 疑问副词</td></tr>
+<tr>
+        <td class="n">28</td>
+        <td class="word">where</td>
+        <td class="cn">在哪里</td>
+        <td class="example"><strong>Where</strong> does Benny sleep?</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">quantifier 数量限定词</td></tr>
+<tr>
+        <td class="n">29</td>
+        <td class="word">a few</td>
+        <td class="cn">几个（可数）</td>
+        <td class="example">There are <strong>a few</strong> hamburgers.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">time phrase 时间短语</td></tr>
+<tr>
+        <td class="n">30</td>
+        <td class="word">half past</td>
+        <td class="cn">几点半</td>
+        <td class="example">School ends at <strong>half past</strong> twelve.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<section class="page">
+  <div class="head">
+    <h1>数学默写 老师版</h1>
+    <div class="meta practice-timing-meta" data-practice-timing="true"><span class="practice-timing">整套预习10分钟 · 单词四项合计20分钟</span><span>2026-12-08</span></div>
+  </div>
+  <div class="checkline">
+    <span>姓名：</span>
+    <span>日期：</span>
+    <span>用时：</span>
+  </div>
+  <table class="compact-vocabulary">
+    <thead>
+      <tr>
+        <th class="n">#</th>
+        <th class="word">单词/词组</th>
+        <th class="cn">中文意思</th>
+        <th class="example">例句/说明</th>
+        <th class="check-col">已掌握</th>
+      </tr>
+    </thead>
+    <tbody>
+<tr class="category-row"><td colspan="5">time/date 时间日期</td></tr>
+<tr>
+        <td class="n">1</td>
+        <td class="word">January</td>
+        <td class="cn">一月</td>
+        <td class="example"><strong>January</strong> is the first month.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">2</td>
+        <td class="word">February</td>
+        <td class="cn">二月</td>
+        <td class="example"><strong>February</strong> is the second month.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">3</td>
+        <td class="word">Thursday</td>
+        <td class="cn">星期四</td>
+        <td class="example"><strong>Thursday</strong> is a weekday.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">4</td>
+        <td class="word">Friday</td>
+        <td class="cn">星期五</td>
+        <td class="example"><strong>Friday</strong> is a weekday.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">5</td>
+        <td class="word">Saturday</td>
+        <td class="cn">星期六</td>
+        <td class="example"><strong>Saturday</strong> is a weekend day.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">6</td>
+        <td class="word">Sunday</td>
+        <td class="cn">星期日</td>
+        <td class="example"><strong>Sunday</strong> is a weekend day.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">time unit 时间单位</td></tr>
+<tr>
+        <td class="n">7</td>
+        <td class="word">year</td>
+        <td class="cn">年</td>
+        <td class="example">A <strong>year</strong> has 12 months.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">numbers 数字</td></tr>
+<tr>
+        <td class="n">8</td>
+        <td class="word">seven</td>
+        <td class="cn">7</td>
+        <td class="example"><strong>Seven</strong> is 7.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">9</td>
+        <td class="word">forty</td>
+        <td class="cn">40</td>
+        <td class="example"><strong>Forty</strong> is 40.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">10</td>
+        <td class="word">ninety</td>
+        <td class="cn">90</td>
+        <td class="example"><strong>Ninety</strong> is 90.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">ordinal numbers 序数</td></tr>
+<tr>
+        <td class="n">11</td>
+        <td class="word">first</td>
+        <td class="cn">第一</td>
+        <td class="example">This is the <strong>first</strong> shape.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">12</td>
+        <td class="word">third</td>
+        <td class="cn">第三</td>
+        <td class="example">This is the <strong>third</strong> shape.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">solid shape 立体图形</td></tr>
+<tr>
+        <td class="n">13</td>
+        <td class="word">lateral face</td>
+        <td class="cn">侧面</td>
+        <td class="example">A <strong>lateral face</strong> is on the side.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">plane shape 平面图形</td></tr>
+<tr>
+        <td class="n">14</td>
+        <td class="word">trapezium</td>
+        <td class="cn">梯形</td>
+        <td class="example">A <strong>trapezium</strong> has exactly one pair of parallel sides.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">geometry 几何</td></tr>
+<tr>
+        <td class="n">15</td>
+        <td class="word">adjacent side</td>
+        <td class="cn">邻边</td>
+        <td class="example">These are <strong>adjacent sides</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<section class="page">
+  <div class="head">
+    <h1>数学认读 老师版</h1>
+    <div class="meta practice-timing-meta" data-practice-timing="true"><span class="practice-timing">整套预习10分钟 · 单词四项合计20分钟</span><span>2026-12-08</span></div>
+  </div>
+  <div class="checkline">
+    <span>姓名：</span>
+    <span>日期：</span>
+    <span>用时：</span>
+  </div>
+  <table class="compact-vocabulary">
+    <thead>
+      <tr>
+        <th class="n">#</th>
+        <th class="word">单词/词组</th>
+        <th class="cn">中文意思</th>
+        <th class="example">例句/说明</th>
+        <th class="check-col">已掌握</th>
+      </tr>
+    </thead>
+    <tbody>
+<tr class="category-row"><td colspan="5">operations 运算</td></tr>
+<tr>
+        <td class="n">1</td>
+        <td class="word">subtraction</td>
+        <td class="cn">减法</td>
+        <td class="example"><strong>Subtraction</strong> means taking away.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">2</td>
+        <td class="word">be left</td>
+        <td class="cn">剩下的</td>
+        <td class="example">How many apples will <strong>be left</strong>?</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">geometry 几何</td></tr>
+<tr>
+        <td class="n">3</td>
+        <td class="word"><span style="font-size: 0.846em; white-space: nowrap;">perpendicular</span> line</td>
+        <td class="cn">垂直线</td>
+        <td class="example"><strong>Perpendicular lines</strong> meet at a right angle.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">4</td>
+        <td class="word">obtuse angle</td>
+        <td class="cn">钝角</td>
+        <td class="example">An <strong>obtuse angle</strong> is greater than 90 degrees and less than 180 degrees.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">5</td>
+        <td class="word">parallel</td>
+        <td class="cn">平行</td>
+        <td class="example"><strong>Parallel</strong> lines never meet.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">6</td>
+        <td class="word">adjacent side</td>
+        <td class="cn">邻边</td>
+        <td class="example">These are <strong>adjacent sides</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">7</td>
+        <td class="word">identical</td>
+        <td class="cn">完全相同的</td>
+        <td class="example">These two triangles are <strong>identical</strong> in shape and size.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">question word 题目词</td></tr>
+<tr>
+        <td class="n">8</td>
+        <td class="word">respectively</td>
+        <td class="cn">分别地</td>
+        <td class="example">Tom and Ben have 2 and 3 books <strong>respectively</strong>.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">shape 形状</td></tr>
+<tr>
+        <td class="n">9</td>
+        <td class="word">circle</td>
+        <td class="cn">圈；圆</td>
+        <td class="example">Draw a <strong>circle</strong> around the answer.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">answer 答案</td></tr>
+<tr>
+        <td class="n">10</td>
+        <td class="word">correct</td>
+        <td class="cn">正确的</td>
+        <td class="example">Choose the <strong>correct</strong> answer.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">place value 位值</td></tr>
+<tr>
+        <td class="n">11</td>
+        <td class="word">units</td>
+        <td class="cn">个位</td>
+        <td class="example">The digit is in the <strong>units</strong> place.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">comparison 比较</td></tr>
+<tr>
+        <td class="n">12</td>
+        <td class="word">more</td>
+        <td class="cn">更多</td>
+        <td class="example">8 is <strong>more</strong> than 5.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">time/date 时间日期</td></tr>
+<tr>
+        <td class="n">13</td>
+        <td class="word">minute hand</td>
+        <td class="cn">分针</td>
+        <td class="example">At three o'clock, the <strong>minute hand</strong> points to 12.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">operations calculation 运算</td></tr>
+<tr>
+        <td class="n">14</td>
+        <td class="word">product</td>
+        <td class="cn">积</td>
+        <td class="example">The <strong>product</strong> is the answer in multiplication.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">15</td>
+        <td class="word">subtract A from B</td>
+        <td class="cn">B-A</td>
+        <td class="example">&quot;<strong>Subtract A from B</strong>&quot; means B - A.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">16</td>
+        <td class="word">dividend</td>
+        <td class="cn">被除数</td>
+        <td class="example">The <strong>dividend</strong> is divided by the divisor.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">teacher math vocabulary 老师数学词汇</td></tr>
+<tr>
+        <td class="n">17</td>
+        <td class="word">stop</td>
+        <td class="cn">停</td>
+        <td class="example"><strong>Stop</strong> counting when you reach twenty.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">currency money 货币</td></tr>
+<tr>
+        <td class="n">18</td>
+        <td class="word">dollar</td>
+        <td class="cn">元</td>
+        <td class="example">One <strong>dollar</strong> has 100 cents.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">19</td>
+        <td class="word">cent</td>
+        <td class="cn">分</td>
+        <td class="example">One <strong>cent</strong> is a small amount of money.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">20</td>
+        <td class="word">expensive</td>
+        <td class="cn">昂贵的</td>
+        <td class="example">This toy costs $50. It is more <strong>expensive</strong> than the $20 toy.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">measurement 测量</td></tr>
+<tr>
+        <td class="n">21</td>
+        <td class="word">fill</td>
+        <td class="cn">填满</td>
+        <td class="example"><strong>Fill</strong> the jug with water.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">22</td>
+        <td class="word">ruler</td>
+        <td class="cn">尺子</td>
+        <td class="example">Use a <strong>ruler</strong> to measure the length of the line segment.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">23</td>
+        <td class="word">measure</td>
+        <td class="cn">测量</td>
+        <td class="example">We <strong>measure</strong> the length with a ruler.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">24</td>
+        <td class="word">gram</td>
+        <td class="cn">克</td>
+        <td class="example">One <strong>gram</strong> is one thousandth of a kilogram.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">25</td>
+        <td class="word">kilogram</td>
+        <td class="cn">千克</td>
+        <td class="example">One <strong>kilogram</strong> is 1,000 grams.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">句型结构</td></tr>
+<tr>
+        <td class="n">26</td>
+        <td class="word">Angle ... is the smallest.</td>
+        <td class="cn">角......是最小的。</td>
+        <td class="example"><strong>Angle</strong> B is the smallest.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">27</td>
+        <td class="word">The lines are <span style="font-size: 0.846em; white-space: nowrap;">perpendicular</span> to each other.</td>
+        <td class="cn">这些线彼此垂直。</td>
+        <td class="example">The lines are perpendicular to each other.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">28</td>
+        <td class="word">... is to the west of ...</td>
+        <td class="cn">......位于......的西侧。</td>
+        <td class="example">The bank is to the west of the school.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr>
+        <td class="n">29</td>
+        <td class="word">... is to the north of ...</td>
+        <td class="cn">......位于......的北侧。</td>
+        <td class="example">The playground is to the north of the hall.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+<tr class="category-row"><td colspan="5">plane shape 平面图形</td></tr>
+<tr>
+        <td class="n">30</td>
+        <td class="word">right-angled trapezium</td>
+        <td class="cn">直角梯形</td>
+        <td class="example">A <strong>right-angled trapezium</strong> has two right angles.</td>
+        <td class="check-col"><span class="box"></span></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<section class="page scan-page">
+      <h1>英语错题 老师版 · 第 1 题</h1>
+      <div class="scan-meta practice-timing-meta" data-practice-timing="true"><span>2026-12-08 · 姓名：</span><span class="practice-timing">整套预习10分钟 · 英语题合计10分钟</span></div>
+      <div class="teacher-scan-layout">
+    <div class="teacher-image-frame"><img class="scan-image"  width="1131" height="1600" src="assets/question_sets/english_selected_mistakes_2026-09-21_media/page-53.png" alt="老师原作答及批改图 · Gary and Mark · 1"></div>
+    <aside class="teacher-answer-margin" aria-label="对应小题答案">
+      <svg class="teacher-answer-guides" aria-hidden="true" preserveAspectRatio="none"></svg>
+      <div class="aligned-answer" data-answer-y="0.323" style="--answer-y:0.323"><p data-answer-index="0">1. at</p></div><div class="aligned-answer" data-answer-y="0.406" style="--answer-y:0.406"><p data-answer-index="1">2. on</p></div><div class="aligned-answer" data-answer-y="0.448" style="--answer-y:0.448"><p data-answer-index="2">3. in</p></div><div class="aligned-answer" data-answer-y="0.627" style="--answer-y:0.627"><p data-answer-index="3">4. in</p></div><div class="aligned-answer" data-answer-y="0.675" style="--answer-y:0.675"><p data-answer-index="4">5. on</p></div><div class="aligned-answer" data-answer-y="0.721" style="--answer-y:0.721"><p data-answer-index="5">6. in</p></div><div class="aligned-answer" data-answer-y="0.765" style="--answer-y:0.765"><p data-answer-index="6">7. in</p></div><div class="aligned-answer" data-answer-y="0.811" style="--answer-y:0.811"><p data-answer-index="7">8. at</p></div>
+    </aside>
+  </div>
+      <div class="question-check"><span class="box"></span> 已掌握</div>
+    </section>
+<section class="page scan-page">
+      <h1>英语错题 老师版 · 第 2 题</h1>
+      <div class="scan-meta practice-timing-meta" data-practice-timing="true"><span>2026-12-08 · 姓名：</span><span class="practice-timing">整套预习10分钟 · 英语题合计10分钟</span></div>
+      <div class="teacher-scan-layout">
+    <div class="teacher-image-frame"><img class="scan-image"  width="645" height="738" src="assets/question_sets/english_screenshot_mistakes_2026-09-20_media/image3.png" alt="老师原作答及批改图 · A. Children in the park: fill in the words shown in the screenshot. · 1"></div>
+    <aside class="teacher-answer-margin" aria-label="对应小题答案">
+      <svg class="teacher-answer-guides" aria-hidden="true" preserveAspectRatio="none"></svg>
+      <div class="aligned-answer" data-answer-y="0.5" style="--answer-y:0.5"><p data-answer-index="0">1. piano</p></div><div class="aligned-answer" data-answer-y="0.56" style="--answer-y:0.56"><p data-answer-index="1">2. basketball</p></div><div class="aligned-answer" data-answer-y="0.623" style="--answer-y:0.623"><p data-answer-index="2">3. table tennis</p></div><div class="aligned-answer" data-answer-y="0.686" style="--answer-y:0.686"><p data-answer-index="3">4. badminton</p></div><div class="aligned-answer" data-answer-y="0.747" style="--answer-y:0.747"><p data-answer-index="4">5. football</p></div><div class="aligned-answer" data-answer-y="0.81" style="--answer-y:0.81"><p data-answer-index="5">6. Chinese chess</p></div><div class="aligned-answer" data-answer-y="0.873" style="--answer-y:0.873"><p data-answer-index="6">7. the violin</p></div><div class="aligned-answer" data-answer-y="0.94" style="--answer-y:0.94"><p data-answer-index="7">8. the flute</p></div>
+    </aside>
+  </div>
+      <div class="question-check"><span class="box"></span> 已掌握</div>
+    </section>
+<section class="page">
+  <div class="head">
+    <h1>三年级数学错题 老师版</h1>
+    <div class="meta practice-timing-meta" data-practice-timing="true"><span class="practice-timing">整套预习10分钟 · 数学题合计10分钟</span><span>2026-12-08</span></div>
+  </div>
+  <div class="checkline">
+    <span>姓名：</span>
+    <span>日期：</span>
+    <span>用时：</span>
+  </div>
+  <div class="question-list">
+    <article class="question-card math-question">
+      <div class="question-meta">第 1 题</div>
+      
+      
+      <img class="question-image" src="assets/question_sets/math_grade3_mistakes_2026-11-02_clean/image5.png" alt="Fill in suitable units. (a) A piece of curtain weighs about 2 ____. (b) A marble weighs about 10 ____. (c) A doll is about 18 ____ tall. (d) A watermelon weighs about 5 ____." />
+      <div class="question-answer"><strong>Answer:</strong> (a) kg; (b) g; (c) cm; (d) kg</div>
+      
+      <div class="question-check"><span class="box"></span> 已掌握</div>
+    </article>
+    <article class="question-card math-question">
+      <div class="question-meta">第 2 题</div>
+      
+      
+      <img class="question-image" src="assets/question_sets/math_grade3_mistakes_2026-10-14_clean/image1.png" alt="After dinner, they take an MTR train to watch the fireworks show at the Tsim Sha Tsui waterfront. (a) The fireworks show will start at eight o’clock in the afternoon. They arrive at the Tsim Sha Tsui waterfront at 7:33 p.m. They are early by ____ minutes. (b) The fireworks show ends at 8:22 p.m. Then they take 38 minutes to return home. They arrive home at ____ : ____ (a.m. / p.m.). It is a very happy day!" />
+      <div class="question-answer"><strong>Answer:</strong> (a) 27 minutes; (b) 9:00 p.m.</div>
+      
+      <div class="question-check"><span class="box"></span> 已掌握</div>
+    </article>
+    <article class="question-card math-question">
+      <div class="question-meta">第 3 题</div>
+      
+      
+      <img class="question-image" src="assets/question_sets/math_grade3_mistakes_2026-11-02_clean/image4.png" alt="Each classroom can hold 4 groups of students. Each group has 8 students. There are 384 students. How many classrooms are needed? Show your working." />
+      <div class="question-answer"><strong>Answer:</strong> 384 ÷ 8 ÷ 4 = 12 classrooms (or 384 ÷ (4 × 8) = 12).</div>
+      
+      <div class="question-check"><span class="box"></span> 已掌握</div>
+    </article>
+  </div>
+</section>
+<script>(function alignTeacherAnswers() {
+  function fit(groups, height, gap) {
+    let offset = 0;
+    const entries = groups.map(group => {
+      const h = group.getBoundingClientRect().height;
+      const anchor = Number(group.dataset.answerY) * height;
+      const entry = { group, h, anchor, offset, desired: anchor - h / 2 - offset };
+      offset += h + gap;
+      return entry;
+    });
+    const total = offset - gap;
+    const blocks = [];
+    entries.forEach((entry, index) => {
+      blocks.push({ start:index, end:index, sum:entry.desired, count:1 });
+      while (blocks.length > 1) {
+        const b = blocks.at(-1), a = blocks.at(-2);
+        if (a.sum / a.count <= b.sum / b.count) break;
+        blocks.splice(-2, 2, { start:a.start, end:b.end, sum:a.sum+b.sum, count:a.count+b.count });
+      }
+    });
+    for (const block of blocks) {
+      const shift = Math.max(0, Math.min(Math.max(0, height-total), block.sum / block.count));
+      for (let i=block.start; i<=block.end; i++) entries[i].top = entries[i].offset + shift;
+    }
+    return { entries, total, maxShift:Math.max(0,...entries.map(e => Math.abs(e.top+e.h/2-e.anchor))) };
+  }
+  function align(layout) {
+    const img = layout.querySelector('img');
+    const aside = layout.querySelector('.teacher-answer-margin');
+    const height = img.getBoundingClientRect().height;
+    if (!height || !img.complete || !img.naturalWidth) return;
+    const groups = Array.from(aside.querySelectorAll('.aligned-answer'));
+    let result;
+    for (let size=13; size>=11; size-=0.5) {
+      aside.style.fontSize = size+'px';
+      result = fit(groups, height, 3);
+      if (result.total <= height && result.maxShift <= height * 0.035) break;
+    }
+    aside.style.height = height+'px';
+    const svg = aside.querySelector('svg');
+    svg.setAttribute('viewBox','0 0 100 '+height);
+    svg.replaceChildren();
+    for (const e of result.entries) {
+      e.group.style.top = e.top+'px';
+      e.group.style.transform = 'none';
+      e.group.dataset.alignmentOffset = (e.top+e.h/2-e.anchor).toFixed(2);
+      const line = document.createElementNS('http://www.w3.org/2000/svg','path');
+      line.setAttribute('d',`M 0 ${e.anchor} L 100 ${e.top+e.h/2}`);
+      svg.appendChild(line);
+    }
+    layout.dataset.alignmentReady = 'true';
+    layout.dataset.answerOverflow = String(result.total > height);
+  }
+  const layouts = Array.from(document.querySelectorAll('.teacher-scan-layout'));
+  const update = () => layouts.forEach(align);
+  for (const layout of layouts) layout.querySelector('img').addEventListener('load',()=>align(layout));
+  if (typeof ResizeObserver !== 'undefined') {
+    const observer = new ResizeObserver(entries => entries.forEach(entry => align(entry.target)));
+    layouts.forEach(layout => observer.observe(layout));
+  }
+  document.addEventListener('toggle',update,true);
+  window.addEventListener('resize',update);
+  window.addEventListener('beforeprint',update);
+  if (document.fonts) document.fonts.ready.then(update);
+  update();
+})();</script>
+</body>
+</html>
