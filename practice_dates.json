@@ -2284,5 +2284,23 @@
       "html": "history/2026-12-09/passed_review_teacher.html?v=03a4f264ad3d",
       "pdf": "printables/passed_review_teacher_2026-12-09.pdf?v=0a1e31e6400f"
     }
+  },
+  "2026-12-10": {
+    "daily_practice_student": {
+      "html": "history/2026-12-10/daily_practice_student.html?v=9a6400fa8558",
+      "pdf": "printables/daily_practice_student_2026-12-10.pdf?v=60fc9103ce74"
+    },
+    "daily_practice_teacher": {
+      "html": "history/2026-12-10/daily_practice_teacher.html?v=9a4a5f458408",
+      "pdf": "printables/daily_practice_teacher_2026-12-10.pdf?v=becafea4ffc5"
+    },
+    "passed_review_student": {
+      "html": "history/2026-12-10/passed_review_student.html?v=79b0a6829827",
+      "pdf": "printables/passed_review_student_2026-12-10.pdf?v=e34d9dcfcd42"
+    },
+    "passed_review_teacher": {
+      "html": "history/2026-12-10/passed_review_teacher.html?v=0603998ec0f4",
+      "pdf": "printables/passed_review_teacher_2026-12-10.pdf?v=dbd50f522262"
+    }
   }
 }
